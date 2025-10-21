@@ -1,7 +1,6 @@
 'use client';
 
-import { useFormState } from 'react-dom';
-import { useEffect } from 'react';
+import { useActionState, useEffect } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -37,7 +36,7 @@ const initialState: FormState = {
 };
 
 export function ProductForm({ product }: { product?: Product }) {
-  const [state, formAction] = useFormState(enhanceProductDescriptionAction, initialState);
+  const [state, formAction] = useActionState(enhanceProductDescriptionAction, initialState);
   const { toast } = useToast();
 
   const {
