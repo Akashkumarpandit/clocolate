@@ -7,4 +7,8 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;
+export const placeholderImages: ImagePlaceholder[] = data.placeholderImages;
+
+export const getPlaceholderImage = (id: string) => {
+    return placeholderImages.find(p => p.id === id) || placeholderImages.find(p => p.id === 'default')!;
+}

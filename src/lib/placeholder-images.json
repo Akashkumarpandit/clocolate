@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Artisanal dark chocolate bar with cocoa nibs.",
+      "imageUrl": "https://images.unsplash.com/photo-1575377427642-087cf684f29d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXJrJTIwY2hvY29sYXRlfGVufDB8fHx8MTc2MTA1NTk4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark chocolate"
+    },
+    {
+      "id": "2",
+      "description": "Smooth milk chocolate squares.",
+      "imageUrl": "https://images.unsplash.com/photo-1679143121627-4dba2860ef50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWlsayUyMGNob2NvbGF0ZXxlbnwwfHx8fDE3NjA5NDI5Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milk chocolate"
+    },
+    {
+      "id": "3",
+      "description": "Creamy white chocolate with raspberries.",
+      "imageUrl": "https://images.unsplash.com/photo-1700411360138-1bd3d70ca291?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aGl0ZSUyMGNob2NvbGF0ZXxlbnwwfHx8fDE3NjA5MzcxMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white chocolate"
+    },
+    {
+      "id": "4",
+      "description": "Sugar-free dark chocolate bites.",
+      "imageUrl": "https://images.unsplash.com/photo-1651000877829-b861ab5d380f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VnYXIlMjBmcmVlfGVufDB8fHx8MTc2MTA2MzMzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sugar free"
+    },
+    {
+      "id": "5",
+      "description": "Assorted chocolate truffles in a box.",
+      "imageUrl": "https://images.unsplash.com/photo-1700353763351-cb61036f3232?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaG9jb2xhdGUlMjB0cnVmZmxlc3xlbnwwfHx8fDE3NjEwNjMzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate truffles"
+    },
+    {
+      "id": "6",
+      "description": "Rich milk chocolate bar with almonds.",
+      "imageUrl": "https://images.unsplash.com/photo-1589375025852-a66cdd127efb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWxtb25kJTIwY2hvY29sYXRlfGVufDB8fHx8MTc2MTA2MzMzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "almond chocolate"
+    },
+    {
+      "id": "7",
+      "description": "Exquisite single-origin dark chocolate.",
+      "imageUrl": "https://images.unsplash.com/photo-1586400928533-da0dbdca07fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXJrJTIwY2hvY29sYXRlfGVufDB8fHx8MTc2MTA1NTk4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark chocolate"
+    },
+    {
+      "id": "8",
+      "description": "Vegan-friendly oat milk chocolate.",
+      "imageUrl": "https://images.unsplash.com/photo-1573731035338-dd80689b7556?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2ZWdhbiUyMGNob2NvbGF0ZXxlbnwwfHx8fDE3NjEwNjMzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegan chocolate"
+    },
+    {
+      "id": "hero",
+      "description": "A beautiful arrangement of various chocolates and cocoa powder.",
+      "imageUrl": "https://images.unsplash.com/photo-1663010622238-52daccc4af53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaG9jb2xhdGUlMjBhc3NvcnRtZW50fGVufDB8fHx8MTc2MTA2MzMzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate assortment"
+    },
+    {
+      "id": "default",
+      "description": "A generic placeholder for a chocolate product.",
+      "imageUrl": "https://images.unsplash.com/photo-1582176604856-e824b4736522?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaG9jb2xhdGV8ZW58MHx8fHwxNzYxMDYzMzMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate"
+    },
+    {
+      "id": "login",
+      "description": "A cup of hot chocolate on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1622484212110-0c65f49e6ec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3QlMjBjaG9jb2xhdGV8ZW58MHx8fHwxNzYxMDU0NzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hot chocolate"
+    }
+  ]
 }
